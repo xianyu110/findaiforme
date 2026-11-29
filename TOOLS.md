@@ -1,6 +1,24 @@
 # FindAIForMe — All tools (flat list)
 
-**11116** tools · updated 2026-11-28
+**11132** tools · updated 2026-11-29
+
+## Recently added / 最近上架 (2026-11-29)
+
+- [Candle](https://github.com/huggingface/candle)
+- [llm.c](https://github.com/karpathy/llm.c)
+- [VoxCPM](https://github.com/OpenBMB/VoxCPM)
+- [Janus](https://github.com/deepseek-ai/Janus)
+- [GLM-4.5](https://github.com/zai-org/GLM-4.5)
+- [FiftyOne](https://github.com/voxel51/fiftyone)
+- [Hibiki](https://github.com/kyutai-labs/hibiki)
+- [Infinity](https://github.com/michaelfeil/infinity)
+- [FastMCP](https://github.com/PrefectHQ/fastmcp)
+- [Jupyter AI](https://github.com/jupyterlab/jupyter-ai)
+- [V-JEPA 2](https://github.com/facebookresearch/vjepa2)
+- [MiniMax-M1](https://github.com/MiniMax-AI/MiniMax-M1)
+- [Qwen2.5-Omni](https://github.com/QwenLM/Qwen2.5-Omni)
+- [rerankers](https://github.com/AnswerDotAI/rerankers)
+- [OneTrainer](https://github.com/Nerogar/OneTrainer)
 
 Prefer browsing by category? See [`tools/INDEX.md`](./tools/INDEX.md).
 
