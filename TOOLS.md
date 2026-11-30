@@ -1,6 +1,24 @@
 # FindAIForMe — All tools (flat list)
 
-**11132** tools · updated 2026-11-29
+**11147** tools · updated 2026-11-30
+
+## Recently added / 最近上架 (2026-11-30)
+
+- [BitNet](https://github.com/microsoft/BitNet)
+- [Mamba](https://github.com/state-spaces/mamba)
+- [RWKV](https://github.com/BlinkDL/RWKV-LM)
+- [Qwen3-Coder](https://github.com/QwenLM/Qwen3-Coder)
+- [Qwen3-Omni](https://github.com/QwenLM/Qwen3-Omni)
+- [Kimi K2](https://github.com/MoonshotAI/Kimi-K2)
+- [NVIDIA Dynamo](https://github.com/ai-dynamo/dynamo)
+- [Boltz](https://github.com/jwohlwend/boltz)
+- [DeepSeek-Coder-V2](https://github.com/deepseek-ai/DeepSeek-Coder-V2)
+- [HunyuanImage 3.0](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0)
+- [MiniMax-M2](https://github.com/MiniMax-AI/MiniMax-M2)
+- [XTuner](https://github.com/InternLM/xtuner)
+- [Codex](https://github.com/openai/codex)
+- [NVIDIA Cosmos](https://github.com/NVIDIA/cosmos)
+- [MegaTTS 3](https://github.com/bytedance/MegaTTS3)
 
 ## Recently added / 最近上架 (2026-11-29)
 
