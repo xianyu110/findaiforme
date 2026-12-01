@@ -1,6 +1,24 @@
 # FindAIForMe — All tools (flat list)
 
-**11147** tools · updated 2026-11-30
+**11166** tools · updated 2026-12-01
+
+## Recently added / 最近上架 (2026-12-01)
+
+- [SAM 3](https://github.com/facebookresearch/sam3)
+- [NVIDIA Isaac GR00T](https://github.com/NVIDIA/Isaac-GR00T)
+- [Genesis World](https://github.com/Genesis-Embodied-AI/genesis-world)
+- [OpenPI](https://github.com/Physical-Intelligence/openpi)
+- [AlphaFold 3](https://github.com/google-deepmind/alphafold3)
+- [RFdiffusion](https://github.com/RosettaCommons/RFdiffusion)
+- [fairseq2](https://github.com/facebookresearch/fairseq2)
+- [ExLlamaV3](https://github.com/turboderp-org/exllamav3)
+- [Kimi-VL](https://github.com/MoonshotAI/Kimi-VL)
+- [Kimi-Audio](https://github.com/MoonshotAI/Kimi-Audio)
+- [gemma.cpp](https://github.com/google/gemma.cpp)
+- [SeedVR](https://github.com/ByteDance-Seed/SeedVR)
+- [HunyuanVideo-Avatar](https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar)
+- [Marigold](https://github.com/prs-eth/Marigold)
+- [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)
 
 ## Recently added / 最近上架 (2026-11-30)
 
