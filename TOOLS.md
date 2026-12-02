@@ -1,6 +1,24 @@
 # FindAIForMe — All tools (flat list)
 
-**11166** tools · updated 2026-12-01
+**11182** tools · updated 2026-12-02
+
+## Recently added / 最近上架 (2026-12-02)
+
+- [Depth Anything 3](https://github.com/ByteDance-Seed/Depth-Anything-3)
+- [Video Depth Anything](https://github.com/DepthAnything/Video-Depth-Anything)
+- [SAM Audio](https://github.com/facebookresearch/sam-audio)
+- [ESM](https://github.com/Biohub/esm)
+- [Protenix](https://github.com/bytedance/Protenix)
+- [Chai-1](https://github.com/chaidiscovery/chai-lab)
+- [SmolLM](https://github.com/huggingface/smollm)
+- [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR)
+- [OmniGen2](https://github.com/VectorSpaceLab/OmniGen2)
+- [Isaac Lab](https://github.com/isaac-sim/IsaacLab)
+- [Helion](https://github.com/pytorch/helion)
+- [ThunderKittens](https://github.com/HazyResearch/ThunderKittens)
+- [Amphion](https://github.com/open-mmlab/Amphion)
+- [Gemma](https://github.com/google-deepmind/gemma)
+- [Step1X-Edit](https://github.com/stepfun-ai/Step1X-Edit)
 
 ## Recently added / 最近上架 (2026-12-01)
 
