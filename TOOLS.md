@@ -1,6 +1,24 @@
 # FindAIForMe — All tools (flat list)
 
-**11182** tools · updated 2026-12-02
+**11198** tools · updated 2026-12-03
+
+## Recently added / 最近上架 (2026-12-03)
+
+- [Qwen3.8](https://github.com/QwenLM/Qwen3.8)
+- [Seed-OSS](https://github.com/ByteDance-Seed/seed-oss)
+- [GLM-V](https://github.com/zai-org/GLM-V)
+- [Perception Models](https://github.com/facebookresearch/perception_models)
+- [SAM 3D Objects](https://github.com/facebookresearch/sam-3d-objects)
+- [SAM 3D Body](https://github.com/facebookresearch/sam-3d-body)
+- [DUSt3R](https://github.com/naver/dust3r)
+- [RF-DETR](https://github.com/roboflow/rf-detr)
+- [HunyuanVideo 1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5)
+- [OpenFold](https://github.com/aqlaboratory/openfold)
+- [fairchem](https://github.com/facebookresearch/fairchem)
+- [MuJoCo](https://github.com/google-deepmind/mujoco)
+- [Newton](https://github.com/newton-physics/newton)
+- [slime](https://github.com/THUDM/slime)
+- [Magma](https://github.com/microsoft/Magma)
 
 ## Recently added / 最近上架 (2026-12-02)
 
