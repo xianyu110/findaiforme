@@ -1,6 +1,24 @@
 # FindAIForMe — All tools (flat list)
 
-**11198** tools · updated 2026-12-03
+**11215** tools · updated 2026-12-04
+
+## Recently added / 最近上架 (2026-12-04)
+
+- [gpt-oss](https://github.com/openai/gpt-oss)
+- [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3)
+- [DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR)
+- [TimesFM](https://github.com/google-research/timesfm)
+- [Evo 2](https://github.com/ArcInstitute/evo2)
+- [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)
+- [CSM](https://github.com/SesameAILabs/csm)
+- [LangExtract](https://github.com/google/langextract)
+- [WeatherNext](https://github.com/google-deepmind/weathernext)
+- [ModernBERT](https://github.com/AnswerDotAI/ModernBERT)
+- [ManiSkill](https://github.com/mani-skill/ManiSkill)
+- [AlphaGeometry](https://github.com/google-deepmind/alphageometry)
+- [HunyuanWorld 1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0)
+- [LongCat-Flash-Chat](https://github.com/meituan-longcat/LongCat-Flash-Chat)
+- [LivePortrait](https://github.com/KlingAIResearch/LivePortrait)
 
 ## Recently added / 最近上架 (2026-12-03)
 
