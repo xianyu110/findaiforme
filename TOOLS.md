@@ -1,6 +1,24 @@
 # FindAIForMe — All tools (flat list)
 
-**11215** tools · updated 2026-12-04
+**11230** tools · updated 2026-12-05
+
+## Recently added / 最近上架 (2026-12-05)
+
+- [DeepSeek-V3.2-Exp](https://github.com/deepseek-ai/DeepSeek-V3.2-Exp)
+- [Qwen4](https://github.com/QwenLM/Qwen4)
+- [Qwen-Image-2.1](https://github.com/QwenLM/Qwen-Image-2.1)
+- [Hunyuan3D 2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)
+- [HunyuanOCR](https://github.com/Tencent-Hunyuan/HunyuanOCR)
+- [Chronos](https://github.com/amazon-science/chronos-forecasting)
+- [MASt3R](https://github.com/naver/mast3r)
+- [Fast3R](https://github.com/facebookresearch/fast3r)
+- [Aurora](https://github.com/microsoft/aurora)
+- [Yi](https://github.com/01-ai/Yi)
+- [FLUX.2](https://github.com/black-forest-labs/flux2)
+- [Hy-MT3](https://github.com/Tencent-Hunyuan/Hy-MT3)
+- [FoundationStereo](https://github.com/NVlabs/FoundationStereo)
+- [ColabFold](https://github.com/sokrypton/ColabFold)
+- [Haru](https://github.com/higurashi-ai/Haru)
 
 ## Recently added / 最近上架 (2026-12-04)
 
