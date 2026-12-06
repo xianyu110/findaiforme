@@ -1,6 +1,24 @@
 # FindAIForMe — All tools (flat list)
 
-**11230** tools · updated 2026-12-05
+**11246** tools · updated 2026-12-06
+
+## Recently added / 最近上架 (2026-12-06)
+
+- [Wan 2.2](https://github.com/Wan-Video/Wan2.2)
+- [Qwen3-Embedding](https://github.com/QwenLM/Qwen3-Embedding)
+- [Mistral Vibe](https://github.com/mistralai/mistral-vibe)
+- [DeepSeekMath-V2](https://github.com/deepseek-ai/DeepSeek-Math-V2)
+- [Chandra OCR](https://github.com/datalab-to/chandra)
+- [Pi3](https://github.com/yyfz/Pi3)
+- [Hallo3](https://github.com/fudan-generative-vision/hallo3)
+- [Kolors](https://github.com/Kwai-Kolors/Kolors)
+- [Moirai](https://github.com/SalesforceAIResearch/uni2ts)
+- [MiniMax-M2.1](https://github.com/MiniMax-AI/MiniMax-M2.1)
+- [Llama Models](https://github.com/meta-llama/llama-models)
+- [Gymnasium](https://github.com/Farama-Foundation/Gymnasium)
+- [DiffRhythm](https://github.com/ASLP-lab/DiffRhythm)
+- [GLM-4-Voice](https://github.com/zai-org/GLM-4-Voice)
+- [MatterSim](https://github.com/microsoft/mattersim)
 
 ## Recently added / 最近上架 (2026-12-05)
 
