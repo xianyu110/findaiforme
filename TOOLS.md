@@ -1,6 +1,24 @@
 # FindAIForMe — All tools (flat list)
 
-**11246** tools · updated 2026-12-06
+**11262** tools · updated 2026-12-07
+
+## Recently added / 最近上架 (2026-12-07)
+
+- [TabPFN](https://github.com/PriorLabs/TabPFN)
+- [MapAnything](https://github.com/facebookresearch/map-anything)
+- [BioEmu2](https://github.com/microsoft/bioemu2)
+- [GLM-5](https://github.com/zai-org/GLM-5)
+- [CogView4](https://github.com/zai-org/CogView4)
+- [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3)
+- [MACE](https://github.com/ACEsuit/mace)
+- [Orb](https://github.com/orbital-materials/orb-models)
+- [Lumina-Image 2.0](https://github.com/Alpha-VLLM/Lumina-Image-2.0)
+- [EasyAnimate](https://github.com/aigc-apps/EasyAnimate)
+- [Step-Video](https://github.com/stepfun-ai/Step-Video-T2V)
+- [ProteinMPNN](https://github.com/dauparas/ProteinMPNN)
+- [Granite 4.0](https://github.com/ibm-granite/granite-4.0-language-models)
+- [Open-Sora Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan)
+- [AniPortrait](https://github.com/Zejun-Yang/AniPortrait)
 
 ## Recently added / 最近上架 (2026-12-06)
 
