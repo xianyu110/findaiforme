@@ -1,6 +1,6 @@
 # Coding & Dev Tools / 编程与开发
 
-**531** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/coding)
+**532** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/coding)
 
 | Name | URL | Pricing |
 |---|---|---|
@@ -535,3 +535,4 @@
 | [套餐雷达](https://taocanleida.com) | https://taocanleida.com | freemium |
 | [欧八面试陪练](https://interview.redboook.cn) | https://interview.redboook.cn | free |
 | [AIBanlv Bot](https://aibanlv.ai) | https://aibanlv.ai | freemium |
+| [MixAI](https://imixai.xyz) | https://imixai.xyz | paid |
