@@ -1,6 +1,24 @@
 # FindAIForMe — All tools (flat list)
 
-**11282** tools · updated 2026-12-07
+**11360** tools · updated 2026-12-24
+
+## Recently added / 最近上架 (2026-12-24) · Free
+
+- [freefall](https://github.com/walidboulanouar/freefall)
+- [Game-Anything](https://github.com/HKUDS/Game-Anything)
+- [MRNote](https://github.com/mrnote-ai/MRNote)
+- [OpenUltron](https://github.com/codeWithNitish01/OpenUltron)
+- [sleepytoken](https://github.com/erkamyaman/sleepytoken)
+- [nanolize](https://github.com/NVlabs/nanolize)
+- [ontology-anything](https://github.com/gogoymh/ontology-anything)
+- [rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)
+- [grad](https://github.com/Gradiated/grad)
+- [MacOverseas](https://github.com/yushu-ing/MacOverseas)
+- [mirabase](https://github.com/mirabase/mirabase)
+- [pdfctx](https://github.com/StanislavV01/pdfctx)
+- [Intelligent-Model-Router](https://github.com/sherwinvishesh/Intelligent-Model-Router)
+- [walzer](https://github.com/DominikScholz/walzer)
+- [how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)
 
 ## Recently added / 最近上架 (2026-12-24) · CN Indie
 
