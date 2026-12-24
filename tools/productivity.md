@@ -1,6 +1,6 @@
 # Productivity / 效率工具
 
-**1332** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/productivity)
+**1337** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/productivity)
 
 | Name | URL | Pricing |
 |---|---|---|
@@ -1336,3 +1336,8 @@
 | [观易堂](https://guanyitang.com/) | https://guanyitang.com/ | freemium |
 | [ViewHTML](https://viewhtml.app) | https://viewhtml.app | freemium |
 | [AI秒记账](https://gist.githubusercontent.com/wujm12138/1cad024149ad8528c03a4286dcffcb58/raw/a097ee5ce7d86bf9b005d657c24d14fc53c8d8b4/ai-miaojizhang.jpg) | https://gist.githubusercontent.com/wujm12138/1cad024149ad8528c03a4286dcffcb58/raw/a097ee5ce7d86bf9b005d657c24d14fc53c8d8b4/ai-miaojizhang.jpg | freemium |
+| [Awesome AI Short Drama](https://huangtaolive.github.io/awesome-ai-short-drama) | https://huangtaolive.github.io/awesome-ai-short-drama | freemium |
+| [We Used This](https://weusedthis.com) | https://weusedthis.com | freemium |
+| [席间桌签](https://xijian-desk.energeticfacet16.chatgpt.site) | https://xijian-desk.energeticfacet16.chatgpt.site | freemium |
+| [KKB.ai](https://kkb.ai) | https://kkb.ai | freemium |
+| [喔喔漫画（Wovum）](https://www.superwao.cn/apps/wowomanga) | https://www.superwao.cn/apps/wowomanga | free |

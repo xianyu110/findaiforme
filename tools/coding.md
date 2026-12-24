@@ -1,6 +1,6 @@
 # Coding & Dev Tools / 编程与开发
 
-**531** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/coding)
+**536** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/coding)
 
 | Name | URL | Pricing |
 |---|---|---|
@@ -535,3 +535,8 @@
 | [套餐雷达](https://taocanleida.com) | https://taocanleida.com | freemium |
 | [欧八面试陪练](https://interview.redboook.cn) | https://interview.redboook.cn | free |
 | [AIBanlv Bot](https://aibanlv.ai) | https://aibanlv.ai | freemium |
+| [选片对单助手](https://zhuankuai.com/o/bread/uLVmF8LbO) | https://zhuankuai.com/o/bread/uLVmF8LbO | freemium |
+| [算力灯塔](https://tokenbeacon.mapletrailnotes.com/calculator) | https://tokenbeacon.mapletrailnotes.com/calculator | freemium |
+| [早市报单簿](https://zhuankuai.com/o/bread/uRgdyXvoB) | https://zhuankuai.com/o/bread/uRgdyXvoB | paid |
+| [PasteShield](https://963239327.github.io/craftleaf-studio/extensions/pasteshield) | https://963239327.github.io/craftleaf-studio/extensions/pasteshield | freemium |
+| [AI多多网](https://aiduoduo.cc) | https://aiduoduo.cc | freemium |

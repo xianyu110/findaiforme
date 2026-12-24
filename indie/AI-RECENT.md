@@ -1,9 +1,29 @@
 # 独立开发者 AI 新站 · 最近同步
 
-更新日期（Asia/Shanghai）：**2026-11-12**
+更新日期（Asia/Shanghai）：**2026-12-24**
 
 | 名称 | 链接 | 简介 | 上游添加日 |
 |---|---|---|---|
+| [选片对单助手](https://zhuankuai.com/o/bread/uLVmF8LbO) | https://zhuankuai.com/o/bread/uLVmF8LbO | 给摄影师用的离线工具，双人版免费合并两份数字片号，完整版 9.90 元买断，可核对最多 12 人的选片清单、标出重号和漏片、估算加选费并生成客户确认单（AI 辅助开发） | 2026-12-24 |
+| [Awesome AI Short Drama](https://huangtaolive.github.io/awesome-ai-short-drama) | https://huangtaolive.github.io/awesome-ai-short-drama | 2026 中文 AI 短剧与入画动态漫开源导览站，按科幻末世、东方仙侠、都市逆袭整理百集片单并提供简/繁/英三语及 llms.txt 检索，打开即看免注册 | 2026-12-24 |
+| [AiMinecraftSkinGenerator](https://aiminecraftskingenerator.app) | https://aiminecraftskingenerator.app | 在线 Minecraft 皮肤生成与编辑工具，提供文字或照片 AI 生成、Classic/Slim 模型、3D 预览及 64×64 像素编辑；手绘编辑器免费免登录，AI 生成需 … | 2026-12-24 |
+| [FunVideo](https://video.funsites.app) | https://video.funsites.app | AI 视频人物替换和照片动作演绎工具，可使用一至两张照片体验内置短视频场景，生成前确认积分报价，按预付积分消耗 | 2026-12-24 |
+| [We Used This](https://weusedthis.com) | https://weusedthis.com | AI 产品停服档案，按产品和时间浏览关闭或已公告停服的记录，保留公告来源和使用者的回忆 | 2026-12-24 |
+| [算力灯塔](https://tokenbeacon.mapletrailnotes.com/calculator) | https://tokenbeacon.mapletrailnotes.com/calculator | 粘贴一段提示词，在浏览器里估算用量，按公开价比较一次请求和一个月的开支，无需注册或配置 API Key | 2026-12-24 |
+| [席间桌签](https://xijian-desk.energeticfacet16.chatgpt.site) | https://xijian-desk.energeticfacet16.chatgpt.site | 免费会议桌牌制作工具，一张 A4 纸单面打印两张双面可读的桌牌，可保存为 PDF。无需登录，姓名和部门仅在浏览器本地处理 - 更多介绍 | 2026-12-24 |
+| [早市报单簿](https://zhuankuai.com/o/bread/uRgdyXvoB) | https://zhuankuai.com/o/bread/uRgdyXvoB | 多店文字报单汇总工具，在本地浏览器区分“再加两袋”和“改成两袋”，把疑似重复的消息单列复核，导出 Excel 采购表。AI 辅助开发，1.0 离线版一次买断 9.90 元，本轮试… | 2026-12-24 |
+| [KKB.ai](https://kkb.ai) | https://kkb.ai | 中英日三语 AI 工具导航，按用途和价格筛选工具，登录后可收藏或免费提交作品供编辑审核，目前仅前端开源 - 更多介绍 | 2026-12-24 |
+| [MixByPic 混搭](https://mixbypic.com) | https://mixbypic.com | AI 写真提示词工具，能保留一张图里的动作，换上另一张图的衣服和场景，免登录复制中文提示词 - 更多介绍 | 2026-12-24 |
+| [Nano Banana 3](https://nanobanana-3.io) | https://nanobanana-3.io | 浏览器端 AI 图像生成与照片编辑工具，基于 Google Nano Banana 3 模型；只修改指定对象而保留面部、光线和背景，可将平面图拆成 3–6 个可编辑图层或透明贴纸… | 2026-12-24 |
+| [PasteShield](https://963239327.github.io/craftleaf-studio/extensions/pasteshield) | https://963239327.github.io/craftleaf-studio/extensions/pasteshield | 把代码、日志或 .env 发给 ChatGPT、Claude、DeepSeek、Cursor 之前，在本机把 API Key、令牌、数据库连接串换成 `<OPENAI_KEY_1… | 2026-12-24 |
+| [PrintColoringSheets](https://printcoloringsheets.com) | https://printcoloringsheets.com | 可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook… | 2026-12-24 |
+| [LynxFlow](https://www.lynxflow.co) | https://www.lynxflow.co | 人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客 | 2026-12-24 |
+| [AI多多网](https://aiduoduo.cc) | https://aiduoduo.cc | ChatGPT、Claude、Gemini、Grok 订阅比价与费用测算网站，支持多地区官方价对照、年付回本与加购临界点计算、AI 使用教程与 IP 连通性检测，免登录直接使用；… | 2026-12-23 |
+| [超级清单](https://hyperlist.top) | https://hyperlist.top | Mac 和 Windows 上的 AI 待办清单，从飞书、企业微信、钉钉、邮件和会议里自动收进别人交代的事，报价、周报、回复邮件由 AI 先写好，你看过再发；数据存在自己电脑上，… | 2026-12-23 |
+| [囤囤鼠](https://tuntunshu.cn) | https://tuntunshu.cn | 个人数据中心，边用边把看过的帖子和评论、群聊、视频转写稿、邮件收进自己电脑里的资料库，随时能搜；内置 Bot 或 Claude Code 据此写出周报和文章，每条结论都能点回原话… | 2026-12-23 |
+| [知途 · 拾价](https://price.yufu.pub) | https://price.yufu.pub | AI 订阅怎么买更划算？聚合 ChatGPT、Claude、Gemini、Cursor 等热门 AI 服务报价，支持全站比价、历史价格查询，还能让你的 AI 助手帮你货比三家 -… | 2026-12-23 |
+| [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans) | https://lightcanvasai.com/zh-hans | 免费 AI 生图网站，免注册，15 个样例可改中文提示词、画风和比例，支持透明背景和无水印 PNG 下载 | 2026-12-23 |
+| [喔喔漫画（Wovum）](https://www.superwao.cn/apps/wowomanga) | https://www.superwao.cn/apps/wowomanga | 跨 iOS 与 Android 的本地与 NAS/网盘漫画阅读器，原生直解 CBZ/RAR5/7Z/PDF/EPUB/MOBI/AZW3，支持 3D 实景书脊墙、五大网盘直连、1… | 2026-12-23 |
 | [AI秒记账](https://gist.githubusercontent.com/wujm12138/1cad024149ad8528c03a4286dcffcb58/raw/a097ee5ce7d86bf9b005d657c24d14fc53c8d8b4/ai-miaojizhang.jpg) | https://gist.githubusercontent.com/wujm12138/1cad024149ad8528c03a4286dcffcb58/raw/a097ee5ce7d86bf9b005d657c24d14fc53c8d8b4/ai-miaojizhang.jpg | 给经常出差、先替公司垫钱的人用的微信小程序。每趟出差单开一个账本，路上说一句或传张票就能记一笔，回来按趟导出 Excel | 2026-11-12 |
 | [Builderoom](https://www.builderoom.com) | https://www.builderoom.com | 独立开发者作品展台，用一句话描述需求就能找到软件，发布作品只需贴一个链接，AI 自动整理介绍与分类，免费提交、不卖排名 | 2026-11-12 |
 | [PhotoSway](https://photosway.com) | https://photosway.com | AI 照片变视频工具站，上传一张宠物照片，套用 Car Alarm、OIIA 猫等爆款跳舞模板做成短视频，附 15 篇分步教程；生成功能正在等候名单中 | 2026-11-12 |

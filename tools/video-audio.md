@@ -1,6 +1,6 @@
 # Video & Audio / 视频与音频
 
-**763** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/video-audio)
+**765** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/video-audio)
 
 | Name | URL | Pricing |
 |---|---|---|
@@ -767,3 +767,5 @@
 | [PhotoSway](https://photosway.com) | https://photosway.com | freemium |
 | [PitchReel](https://pitchreel.newkwlab.com) | https://pitchreel.newkwlab.com | freemium |
 | [AI Rap Video](https://ai-rapvideo.cc) | https://ai-rapvideo.cc | freemium |
+| [FunVideo](https://video.funsites.app) | https://video.funsites.app | freemium |
+| [囤囤鼠](https://tuntunshu.cn) | https://tuntunshu.cn | freemium |

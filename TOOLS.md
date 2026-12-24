@@ -1,9 +1,31 @@
 # FindAIForMe — All tools (flat list)
 
-**11262** tools · updated 2026-12-07
+**11282** tools · updated 2026-12-07
 
-## Recently added / 最近上架 (2026-12-07)
+## Recently added / 最近上架 (2026-12-24) · CN Indie
 
+- [选片对单助手](https://zhuankuai.com/o/bread/uLVmF8LbO)
+- [Awesome AI Short Drama](https://huangtaolive.github.io/awesome-ai-short-drama)
+- [AiMinecraftSkinGenerator](https://aiminecraftskingenerator.app)
+- [FunVideo](https://video.funsites.app)
+- [We Used This](https://weusedthis.com)
+- [算力灯塔](https://tokenbeacon.mapletrailnotes.com/calculator)
+- [席间桌签](https://xijian-desk.energeticfacet16.chatgpt.site)
+- [早市报单簿](https://zhuankuai.com/o/bread/uRgdyXvoB)
+- [KKB.ai](https://kkb.ai)
+- [MixByPic 混搭](https://mixbypic.com)
+- [Nano Banana 3](https://nanobanana-3.io)
+- [PasteShield](https://963239327.github.io/craftleaf-studio/extensions/pasteshield)
+- [PrintColoringSheets](https://printcoloringsheets.com)
+- [LynxFlow](https://www.lynxflow.co)
+- [AI多多网](https://aiduoduo.cc)
+- [超级清单](https://hyperlist.top)
+- [囤囤鼠](https://tuntunshu.cn)
+- [知途 · 拾价](https://price.yufu.pub)
+- [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans)
+- [喔喔漫画（Wovum）](https://www.superwao.cn/apps/wowomanga)
+
+## Recently added
 - [TabPFN](https://github.com/PriorLabs/TabPFN)
 - [MapAnything](https://github.com/facebookresearch/map-anything)
 - [BioEmu2](https://github.com/microsoft/bioemu2)

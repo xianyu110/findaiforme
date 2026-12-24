@@ -1,6 +1,6 @@
 # Education & Research / 教育与研究
 
-**913** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/education)
+**914** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/education)
 
 | Name | URL | Pricing |
 |---|---|---|
@@ -917,3 +917,4 @@
 | [Zida AI](https://zida.school/) | https://zida.school/ | free |
 | [Ztalk.ai](https://ztalk.ai/) | https://ztalk.ai/ | freemium |
 | [包阅AI](https://baoyueai.com/) | https://baoyueai.com/ | free |
+| [LynxFlow](https://www.lynxflow.co) | https://www.lynxflow.co | paid |

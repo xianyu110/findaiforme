@@ -1,6 +1,6 @@
 # Image & Design / 图像与设计
 
-**2042** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/image-design)
+**2047** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/image-design)
 
 | Name | URL | Pricing |
 |---|---|---|
@@ -2046,3 +2046,8 @@
 | [SparkPix](https://sparkpix.ai) | https://sparkpix.ai | freemium |
 | [Spaceora](https://spaceora.app) | https://spaceora.app | freemium |
 | [CarWrapDesign](https://carwrapdesign.app) | https://carwrapdesign.app | freemium |
+| [AiMinecraftSkinGenerator](https://aiminecraftskingenerator.app) | https://aiminecraftskingenerator.app | freemium |
+| [MixByPic 混搭](https://mixbypic.com) | https://mixbypic.com | freemium |
+| [Nano Banana 3](https://nanobanana-3.io) | https://nanobanana-3.io | freemium |
+| [PrintColoringSheets](https://printcoloringsheets.com) | https://printcoloringsheets.com | freemium |
+| [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans) | https://lightcanvasai.com/zh-hans | freemium |

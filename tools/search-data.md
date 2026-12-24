@@ -1,6 +1,6 @@
 # Search & Data / 搜索与数据
 
-**105** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/search-data)
+**106** tools · [← Catalog index](./INDEX.md) · [Site](https://findaifor.me/categories/search-data)
 
 | Name | URL | Pricing |
 |---|---|---|
@@ -109,3 +109,4 @@
 | [You.com](https://you.com) | https://you.com | freemium |
 | [YouMind](https://youmind.com/) | https://youmind.com/ | freemium |
 | [Lumno](https://lumno.kubai.design) | https://lumno.kubai.design | free |
+| [知途 · 拾价](https://price.yufu.pub) | https://price.yufu.pub | freemium |
