@@ -1,6 +1,24 @@
 # FindAIForMe — All tools (flat list)
 
-**11360** tools · updated 2026-12-24
+**11378** tools · updated 2026-12-25
+
+## Recently added / 最近上架 (2026-12-25) · Free
+
+- [video-to-markdown](https://github.com/clipy-recorder/video-to-markdown)
+- [claude-watch-video](https://github.com/clipy-recorder/claude-watch-video)
+- [keytremor](https://github.com/ds-kimi/keytremor)
+- [piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol)
+- [Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield)
+- [inferrax](https://github.com/erfanzar/inferrax)
+- [patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender)
+- [WorldAAKit](https://github.com/MassLab-SII/WorldAAKit)
+- [gemlatch](https://github.com/DicSeek/gemlatch)
+- [Spellcast3d](https://github.com/IgorAherne/Spellcast3d)
+- [SparkDiffusion](https://github.com/AlibabaResearch/SparkDiffusion)
+- [tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone)
+- [dreamshift](https://github.com/dreamshiftdev/dreamshift)
+- [pawn](https://github.com/d3xvn/pawn)
+- [GCPU](https://github.com/Generated-Computers/GCPU)
 
 ## Recently added / 最近上架 (2026-12-24) · Free
 

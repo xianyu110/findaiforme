@@ -20,9 +20,9 @@
 
 ## 目录规模 / Catalog size
 
-**以官网实时数据为准**（核对日期：2026-12-24，来源：D1 `aitoolsdir_tools` / [findaifor.me](https://findaifor.me/)）：
+**以官网实时数据为准**（核对日期：2026-12-25，来源：D1 `aitoolsdir_tools` / [findaifor.me](https://findaifor.me/)）：
 
-- 约 **11,360** 个 AI 工具
+- 约 **11,378** 个 AI 工具
 - **12** 个分类
 
 本仓库 `tools/`、`TOOLS.md` 是便于浏览的 Markdown 快照（上次全量导出：2026-11-01，约 10,705 条 / 当时 11 个分类文件）。快照可能与官网略有出入；**请以 https://findaifor.me/ 为准**。
@@ -47,7 +47,7 @@
 | Automation & Workflow | 自动化与工作流 | 315 | [findaifor.me](https://findaifor.me/categories/automation) | _(snapshot pending — see live)_ |
 | Directories & Discovery | 目录与发现 | 320 | [findaifor.me](https://findaifor.me/categories/directories) | [tools/directories.md](./tools/directories.md) |
 
-> 各分类 live count 取自官网分类页「N个工具」；工具可跨分类，分类合计会大于全站去重总数 11,360。
+> 各分类 live count 取自官网分类页「N个工具」；工具可跨分类，分类合计会大于全站去重总数 11,378。
 
 ## 站点功能（与官网一致）
 
