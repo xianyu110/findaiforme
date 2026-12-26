@@ -38,29 +38,6 @@
 - [walzer](https://github.com/DominikScholz/walzer)
 - [how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)
 
-## Recently added / 最近上架 (2026-12-24) · CN Indie
-
-- [选片对单助手](https://zhuankuai.com/o/bread/uLVmF8LbO)
-- [Awesome AI Short Drama](https://huangtaolive.github.io/awesome-ai-short-drama)
-- [AiMinecraftSkinGenerator](https://aiminecraftskingenerator.app)
-- [FunVideo](https://video.funsites.app)
-- [We Used This](https://weusedthis.com)
-- [算力灯塔](https://tokenbeacon.mapletrailnotes.com/calculator)
-- [席间桌签](https://xijian-desk.energeticfacet16.chatgpt.site)
-- [早市报单簿](https://zhuankuai.com/o/bread/uRgdyXvoB)
-- [KKB.ai](https://kkb.ai)
-- [MixByPic 混搭](https://mixbypic.com)
-- [Nano Banana 3](https://nanobanana-3.io)
-- [PasteShield](https://963239327.github.io/craftleaf-studio/extensions/pasteshield)
-- [PrintColoringSheets](https://printcoloringsheets.com)
-- [LynxFlow](https://www.lynxflow.co)
-- [AI多多网](https://aiduoduo.cc)
-- [超级清单](https://hyperlist.top)
-- [囤囤鼠](https://tuntunshu.cn)
-- [知途 · 拾价](https://price.yufu.pub)
-- [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans)
-- [喔喔漫画（Wovum）](https://www.superwao.cn/apps/wowomanga)
-
 ## Recently added
 - [TabPFN](https://github.com/PriorLabs/TabPFN)
 - [MapAnything](https://github.com/facebookresearch/map-anything)
@@ -495,18 +472,6 @@ Prefer browsing by category? See [`tools/INDEX.md`](./tools/INDEX.md).
 - [FlagEmbedding](https://github.com/FlagOpen/FlagEmbedding)
 - [PEFT](https://github.com/huggingface/peft)
 
-## Recently added / 最近上架 (2026-11-12) · CN Indie
-
-- [AI秒记账](https://gist.githubusercontent.com/wujm12138/1cad024149ad8528c03a4286dcffcb58/raw/a097ee5ce7d86bf9b005d657c24d14fc53c8d8b4/ai-miaojizhang.jpg)
-- [Builderoom](https://www.builderoom.com)
-- [PhotoSway](https://photosway.com)
-- [套餐雷达](https://taocanleida.com)
-- [FinchGram](https://www.finchgram.com)
-- [欧八面试陪练](https://interview.redboook.cn)
-- [PitchReel](https://pitchreel.newkwlab.com)
-- [AI Rap Video](https://ai-rapvideo.cc)
-- [AIBanlv Bot](https://aibanlv.ai)
-
 ## Recently added / 最近上架 (2026-11-12)
 
 - [SAM 2](https://github.com/facebookresearch/sam2)
@@ -667,13 +632,6 @@ Prefer browsing by category? See [`tools/INDEX.md`](./tools/INDEX.md).
 - [SGLang](https://www.sglang.io)
 - [AI SDK](https://ai-sdk.dev)
 
-## Recently added / 最近上架 (2026-10-28) · CN Indie
-
-
-- [ReclipMuse](https://www.reclipmuse.com)
-- [Choosin Texas AI](https://choosintexas.run)
-- [wywmysweetie AI](https://wywmysweetie.run)
-
 ## Recently added
 - [Langfuse](https://langfuse.com)
 - [LiteLLM](https://www.litellm.ai)
@@ -691,18 +649,6 @@ Prefer browsing by category? See [`tools/INDEX.md`](./tools/INDEX.md).
 - [Docling](https://docling.ai)
 - [LangChain](https://www.langchain.com)
 
-## Recently added / 最近上架 (2026-10-27) · CN Indie
-
-- [Spaceora](https://spaceora.app)
-- [OpenMontage Drama Studio](https://openmontage.dtok.io)
-- [Lumno](https://lumno.kubai.design)
-- [ReelMorph](https://reelmorph.app)
-- [CarWrapDesign](https://carwrapdesign.app)
-- [YIX](https://yix.ai)
-- [Ideoy](https://ideoy.ai)
-- [ShotTide](https://shottide.com)
-- [审美工程](https://leenlbma.github.io/aesthetic-engineering)
-
 ## Recently added
 - [Coze](https://www.coze.com)
 - [Tongyi Qianwen](https://tongyi.aliyun.com)
@@ -719,29 +665,6 @@ Prefer browsing by category? See [`tools/INDEX.md`](./tools/INDEX.md).
 - [Supermaven](https://supermaven.com)
 - [DuckDuckGo AI Chat](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat)
 - [Jimeng](https://jimeng.jianying.com)
-
-## Recently added / 最近上架 (2026-10-26) · CN Indie
-
-- [Aitoword](https://aitoword.online)
-- [VideoDance](https://videodance.co)
-- [seedance 3.0](https://seedance3.si)
-- [PalaPili](https://palapili.com)
-- [AI Image Combiner](https://ai-image-combiner.com)
-- [AI Dance Generator](https://danceaigenerator.com)
-- [匠工具箱 TakumiKit](https://tools.takumikit.com)
-- [Paper Texture](https://paper-texture.com/paper-texture-overlay)
-- [Everygen AI](https://everygenai.io)
-- [UUScribe](https://scribe.uustudio.cc)
-- [巨浪 AI](https://jvlangai.com)
-- [Voltip](https://voltip.firlab.app)
-- [VideoTextRemover](https://videotextremover.ai)
-- [SparkPix](https://sparkpix.ai)
-- [MagicRemover](https://magicremover.org)
-- [AI Genjutsu](https://aigenjutsu.org)
-- [Rainku](https://www.rainku.com)
-- [Tuneku FM](https://www.tuneku.com)
-- [Flux3Max](https://flux3max.net)
-- [ViewHTML](https://viewhtml.app)
 
 ## Recently added
 - [agent-qa](https://vostride.com)
