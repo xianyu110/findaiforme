@@ -724,6 +724,7 @@
 | [SendRoq](https://sendroq.com/) | https://sendroq.com/ | freemium |
 | [SendWo](https://sendwo.com/) | https://sendwo.com/ | freemium |
 | [Senuto](https://senuto.com/en) | https://senuto.com/en | freemium |
+| [SEO Site Audit by Perth Digital Edge](https://perthdigitaledge.com.au/tools/seo-site-audit/) | https://perthdigitaledge.com.au/tools/seo-site-audit/ | free |
 | [SEO Writing AI](https://seowriting.ai/) | https://seowriting.ai/ | freemium |
 | [SEO.AI](https://seo.ai/) | https://seo.ai/ | freemium |
 | [seo.ing](https://seo.ing/) | https://seo.ing/ | freemium |
